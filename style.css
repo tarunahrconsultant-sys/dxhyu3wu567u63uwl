@@ -1,0 +1,43 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    color: lightblue;
+    background-color: firebrick;
+}
+
+a {
+    color: gray;
+    text-decoration: (on: none);
+}
+
+a:hover {
+    color: orange;
+}
+
+ul li:hover {
+    color: firebrick;
+}
+
+ul li:nth-child(3) {
+    background-color: darkred;
+}
+
+p:not(:first-of-type) {
+    text-decoration: underline;
+}
+
+ul li::before {
+    content: "⭐";
+}
+
+a::after {
+    content: "✍️";
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: firebrick;
+}
